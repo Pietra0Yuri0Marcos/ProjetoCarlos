@@ -1,0 +1,566 @@
+/* Seletor de elemento */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F3F1;
+    color: #292929;
+    line-height: 1.6;
+}
+
+/* Variáveis de cores */
+:root {
+    --vermelho: #B8323E;
+    --vermelho-escuro: #8F2635;
+    --vermelho-queimado: #A64B45;
+    --grafite: #292929;
+    --cinza: #555555;
+    --cinza-claro: #E5E2DF;
+    --branco: #FFFFFF;
+}
+
+/* Seletor agrupado */
+h1, h2, h3 {
+    color: var(--grafite);
+}
+
+a {
+    text-decoration: none;
+    color: currentColor;
+}
+
+
+/* =====================================
+   2. MENU DE NAVEGAÇÃO
+===================================== */
+
+header {
+    background-color: var(--branco);
+    padding: 20px 7%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--grafite);
+}
+
+.logo span {
+    color: var(--vermelho);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a {
+    color: var(--cinza);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Pseudo-classe :hover */
+.menu a:hover {
+    color: var(--vermelho);
+}
+
+
+/* =====================================
+   3. APRESENTAÇÃO INICIAL
+===================================== */
+
+.inicio {
+    min-height: 550px;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    /* Múltiplos backgrounds e gradiente */
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(200, 121, 112, 0.25),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #F4F3F1,
+            #EDE7E5
+        );
+}
+
+.inicio-texto {
+    max-width: 600px;
+
+    /* Animação */
+    animation: aparecer 1s ease;
+}
+
+.destaque {
+    color: var(--vermelho-queimado);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.inicio h1 span {
+    color: var(--vermelho);
+}
+
+.inicio h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.inicio-texto p {
+    color: var(--cinza);
+    margin-bottom: 25px;
+}
+
+.inicio-foto img {
+    width: 280px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 150px 150px 20px 20px;
+    border: 6px solid white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =====================================
+   4. BOTÕES
+===================================== */
+
+.botao {
+    display: inline-block;
+    padding: 13px 25px;
+    color: white;
+
+    /* Gradiente no botão */
+    background: linear-gradient(
+        120deg,
+        #B8323E,
+        #A64B45
+    );
+
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: translateY(-4px) scale(1.03);
+    background: linear-gradient(
+        120deg,
+        #8F2635,
+        #B8323E
+    );
+}
+
+
+/* =====================================
+   5. SEÇÕES GERAIS
+===================================== */
+
+.secao {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.secao h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: var(--cinza);
+    margin-bottom: 40px;
+}
+
+.fundo-cinza {
+    background-color: #EAE8E6;
+}
+
+
+/* =====================================
+   6. SOBRE MIM
+===================================== */
+
+.sobre-conteudo {
+    max-width: 900px;
+    margin: auto;
+    text-align: justify;
+    color: var(--cinza);
+    line-height: 1.9;
+
+    /* Requisito: CSS Columns */
+    column-count: 2;
+    column-gap: 40px;
+}
+
+
+/* =====================================
+   7. CARDS DE FORMAÇÃO
+===================================== */
+
+.container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--vermelho);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    color: var(--cinza);
+}
+
+.card span {
+    display: block;
+    margin-top: 15px;
+    color: var(--vermelho-queimado);
+    font-size: 14px;
+}
+
+.icone {
+    font-size: 35px;
+}
+
+
+/* =====================================
+   8. PROJETOS
+===================================== */
+
+.projeto {
+    width: 320px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+.projeto img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.projeto-texto {
+    padding: 22px;
+}
+
+.projeto-texto h3 {
+    margin-bottom: 10px;
+}
+
+.projeto-texto p {
+    color: var(--cinza);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.technologies,
+.projeto-texto span {
+    color: var(--vermelho);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   9. HABILIDADES
+===================================== */
+
+.habilidades {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.habilidade {
+    background: white;
+    color: var(--grafite);
+    padding: 15px 30px;
+    border-radius: 8px;
+    border: 1px solid var(--cinza-claro);
+    transition: 0.3s;
+}
+
+.habilidade:hover {
+    background: var(--vermelho);
+    color: white;
+    transform: scale(1.08);
+}
+
+
+/* =====================================
+   10. INTERESSES PESSOAIS
+===================================== */
+
+.interesses {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.interesse {
+    width: 250px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.interesse:hover {
+    transform: translateY(-7px);
+}
+
+.interesse span {
+    font-size: 35px;
+}
+
+.interesse h3 {
+    margin: 12px 0;
+}
+
+.interesse p {
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   11. CONTATO E REDES SOCIAIS
+===================================== */
+
+.contato {
+    padding: 80px 10%;
+    text-align: center;
+    color: white;
+
+    /* Gradiente no contato */
+    background: linear-gradient(
+        120deg,
+        #292929,
+        #555555,
+        #8F2635
+    );
+}
+
+.contato h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    margin-bottom: 25px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.redes a {
+    padding: 12px 25px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    background: white;
+    color: var(--vermelho);
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   12. RODAPÉ
+===================================== */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: white;
+
+    /* Terceiro gradiente */
+    background: linear-gradient(
+        90deg,
+        #292929,
+        #8F2635
+    );
+}
+
+footer p {
+    font-size: 13px;
+}
+
+
+/* =====================================
+   13. ANIMAÇÕES
+===================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   14. TRANSFORMAÇÕES DECORATIVAS
+===================================== */
+
+.icone {
+    display: inline-block;
+    transform: rotate(-5deg);
+}
+
+
+/* =====================================
+   15. BORDER IMAGE
+===================================== */
+
+.card:last-child {
+    border: 4px solid;
+    border-image: linear-gradient(
+        135deg,
+        #B8323E,
+        #C87970
+    ) 1;
+}
+
+
+/* =====================================
+   16. SELETORES AVANÇADOS
+===================================== */
+
+/* Seleciona o primeiro item do menu */
+.menu li:first-child a {
+    color: var(--vermelho);
+}
+
+/* Seleciona links ao passar o mouse */
+.redes a:hover {
+    color: var(--vermelho);
+}
+
+
+/* =====================================
+   17. RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-conteudo {
+        column-count: 1;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .inicio h1 {
+        font-size: 34px;
+    }
+
+    .inicio-foto img {
+        width: 220px;
+        height: 260px;
+    }
+
+    .secao {
+        padding: 60px 7%;
+    }
+
+    .secao h2 {
+        font-size: 27px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+}

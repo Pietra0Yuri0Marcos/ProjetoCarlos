@@ -1,0 +1,64 @@
+body {
+    background: #F4F3F1;
+    color: #292929;
+    font-family: Arial;
+    margin: 0;
+    text-align: center;
+}
+
+header, .card {
+    background: white;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #B8323E;
+}
+
+nav a {
+    color: #292929;
+    margin: 8px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #B8323E;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.card {
+    width: 250px;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+#formacao, #habilidades {
+    background: #EAE8E6;
+}
+
+#contato {
+    background: #292929;
+    color: white;
+}
+
+#contato h2, #contato a {
+    color: white;
+}
+
+footer {
+    background: #8F2635;
+    color: white;
+    padding: 15px;
+}

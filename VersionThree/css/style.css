@@ -1,0 +1,778 @@
+
+/* =====================================
+   1. CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+:root {
+    --vermelho: #B8323E;
+    --vinho: #8F2635;
+    --rosa: #E9B7B5;
+    --rosa-claro: #F8E5E2;
+    --bege: #FFF9F4;
+    --branco: #FFFFFF;
+    --grafite: #292929;
+    --cinza: #666666;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bege);
+    color: var(--grafite);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =====================================
+   2. MENU
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(255, 249, 244, 0.95);
+
+    backdrop-filter: blur(10px);
+
+    padding: 17px 7%;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--vinho);
+}
+
+.logo span {
+    color: var(--vermelho);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--cinza);
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--vermelho);
+}
+
+
+/* =====================================
+   3. APRESENTAÇÃO
+===================================== */
+
+.inicio {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 70px;
+    padding: 80px 10%;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            #F8DAD5,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #FFF9F4,
+            #F5E6E1
+        );
+}
+
+.inicio-texto {
+    max-width: 550px;
+    animation: aparecer 1s ease;
+}
+
+.etiqueta {
+    display: inline-block;
+
+    color: var(--vermelho);
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.inicio h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.inicio h1 span {
+    color: var(--vermelho);
+}
+
+.inicio h2 {
+    font-size: 21px;
+    font-weight: normal;
+    color: var(--cinza);
+    margin-bottom: 20px;
+}
+
+.inicio-texto p {
+    color: var(--cinza);
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+
+    padding: 14px 27px;
+
+    background: var(--vermelho);
+    color: white;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: var(--vinho);
+    transform: translateY(-5px);
+}
+
+.inicio-foto {
+    position: relative;
+}
+
+.inicio-foto img {
+    width: 300px;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 8px solid white;
+
+    box-shadow: 0 12px 30px rgba(143, 38, 53, 0.15);
+
+    transition: 0.4s;
+}
+
+.inicio-foto img:hover {
+    transform: rotate(4deg) scale(1.04);
+}
+
+.decoracao {
+    position: absolute;
+    right: -15px;
+    bottom: 15px;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--vermelho);
+    color: white;
+
+    font-size: 35px;
+
+    border-radius: 50%;
+}
+
+
+/* =====================================
+   4. SEÇÕES GERAIS
+===================================== */
+
+.secao {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.secao h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.secao h2 span {
+    color: var(--vermelho);
+}
+
+.subtitulo {
+    color: var(--cinza);
+    margin-bottom: 45px;
+}
+
+.fundo-rosa {
+    background: var(--rosa-claro);
+}
+
+
+/* =====================================
+   5. SOBRE MIM
+===================================== */
+
+.sobre-caixa {
+    max-width: 950px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 45px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+
+    text-align: left;
+}
+
+.sobre-foto {
+    flex-shrink: 0;
+}
+
+.sobre-foto img {
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 7px solid var(--rosa-claro);
+}
+
+.sobre-texto h3 {
+    color: var(--vermelho);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.sobre-texto p {
+    color: var(--cinza);
+    white-space: pre-line;
+}
+
+.frase {
+    display: inline-block;
+    margin-top: 20px;
+
+    color: var(--vermelho);
+    font-weight: bold;
+}
+
+
+/* =====================================
+   6. FORMAÇÃO
+===================================== */
+
+.container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+
+    position: relative;
+
+    background: white;
+
+    padding: 35px 25px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) rotate(-1deg);
+}
+
+.icone-card {
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: auto auto 20px;
+
+    background: var(--rosa-claro);
+
+    border-radius: 50%;
+
+    font-size: 35px;
+}
+
+.numero {
+    color: var(--rosa);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.card p {
+    color: var(--cinza);
+}
+
+.ano {
+    display: inline-block;
+    margin-top: 15px;
+
+    color: var(--vermelho);
+    font-weight: bold;
+}
+
+
+/* =====================================
+   7. PROJETOS
+===================================== */
+
+.container-projetos {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.projeto {
+    width: 330px;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(184, 50, 62, 0.12);
+}
+
+.projeto-imagem {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.projeto-imagem img {
+    width: 190px;
+    height: 190px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 7px solid var(--rosa-claro);
+
+    transition: 0.4s;
+}
+
+.projeto:hover .projeto-imagem img {
+    transform: scale(1.06) rotate(3deg);
+}
+
+.projeto-numero {
+    display: inline-block;
+
+    color: var(--vermelho);
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.projeto h3 {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.projeto p {
+    color: var(--cinza);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.tecnologias {
+    color: var(--vermelho);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   8. HABILIDADES
+===================================== */
+
+.habilidades {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.habilidade {
+    padding: 17px 27px;
+
+    background: white;
+
+    color: var(--grafite);
+
+    border: 2px solid transparent;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+
+    transition: 0.3s;
+}
+
+.habilidade:hover {
+    background: var(--vermelho);
+    color: white;
+
+    transform: translateY(-6px) rotate(-2deg);
+}
+
+
+/* =====================================
+   9. INTERESSES
+===================================== */
+
+.interesses {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.interesse {
+    width: 260px;
+
+    padding: 35px 25px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s;
+}
+
+.interesse:hover {
+    transform: translateY(-8px);
+    background: var(--rosa-claro);
+}
+
+.interesse-icone {
+    width: 85px;
+    height: 85px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto auto 18px;
+
+    background: var(--rosa-claro);
+
+    border-radius: 50%;
+
+    font-size: 35px;
+}
+
+.interesse h3 {
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.interesse p {
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   10. CONTATO
+===================================== */
+
+.contato {
+    padding: 85px 10%;
+
+    text-align: center;
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #8F2635,
+        #B8323E,
+        #C87970
+    );
+}
+
+.contato .etiqueta {
+    color: #FFE1DC;
+}
+
+.contato h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    margin-bottom: 30px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.redes a {
+    padding: 13px 25px;
+
+    border: 2px solid white;
+
+    border-radius: 30px;
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    background: white;
+    color: var(--vermelho);
+
+    transform: translateY(-5px);
+}
+
+.voltar {
+    display: inline-block;
+    margin-top: 35px;
+
+    color: white;
+    font-weight: bold;
+
+    border-bottom: 1px solid white;
+}
+
+
+/* =====================================
+   11. RODAPÉ
+===================================== */
+
+footer {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background: var(--grafite);
+
+    color: white;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+footer a {
+    display: inline-block;
+    margin-top: 12px;
+
+    color: #F0B9B5;
+
+    font-size: 13px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+/* =====================================
+   12. ANIMAÇÕES
+===================================== */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================
+   13. RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .inicio {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .sobre-caixa {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+
+    .inicio {
+        padding: 55px 7%;
+    }
+
+    .inicio h1 {
+        font-size: 38px;
+    }
+
+    .inicio h2 {
+        font-size: 18px;
+    }
+
+    .inicio-foto img {
+        width: 230px;
+        height: 230px;
+    }
+
+    .secao {
+        padding: 65px 7%;
+    }
+
+    .secao h2 {
+        font-size: 28px;
+    }
+
+    .sobre-caixa {
+        padding: 25px 18px;
+    }
+
+    .sobre-foto img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .projeto {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .projeto-imagem img {
+        width: 170px;
+        height: 170px;
+    }
+
+    .contato h2 {
+        font-size: 28px;
+    }
+
+}
