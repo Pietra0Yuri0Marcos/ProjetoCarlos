@@ -49,40 +49,42 @@ nav a:hover {
     color: #B8323E;
 }
 
-/* PAINEL PRINCIPAL */
+/* PAINEL */
 .painel {
-    padding: 45px 9%;
+    padding: 40px 9%;
 }
 
+/* DUAS IMAGENS INICIAIS */
 .perfil {
-    text-align: center;
-    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 10%;
+    gap: 30px;
 }
 
-.perfil img {
-    width: 170px;
-    height: 170px;
+.perfil-foto img {
+    width: 230px;
+    height: 230px;
     border-radius: 50%;
     object-fit: cover;
-    border: 6px solid #F8E5E2;
+    border: 7px solid #F8E5E2;
 }
 
-.perfil h1 {
-    margin: 12px 0;
-    font-size: 35px;
+.perfil-mao img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
 }
 
-.perfil h1 span {
-    color: #B8323E;
-}
-
-.perfil p {
-    margin-top: 10px;
-}
-
+/* TÍTULO */
 .titulo {
     text-align: center;
     margin-bottom: 30px;
+}
+
+.titulo h2 {
+    font-size: 30px;
 }
 
 /* TABELINHAS */
@@ -95,8 +97,8 @@ nav a:hover {
 .bloco {
     background: white;
     padding: 25px;
-    border-radius: 18px;
     border: 1px solid #EAD5D2;
+    border-radius: 18px;
     scroll-margin-top: 100px;
 }
 
@@ -107,8 +109,6 @@ nav a:hover {
 
 .bloco span {
     color: #B8323E;
-    font-size: 12px;
-    font-weight: bold;
 }
 
 .sobre, .projetos, .interesses {
@@ -121,7 +121,6 @@ nav a:hover {
     height: 100px;
     border-radius: 50%;
     object-fit: cover;
-    margin: 10px 0;
 }
 
 .projeto-item {
@@ -165,10 +164,6 @@ nav a:hover {
     margin: 12px 0;
 }
 
-.interesse-item span {
-    font-size: 25px;
-}
-
 hr {
     border: 0;
     border-top: 1px solid #EAD5D2;
@@ -189,10 +184,10 @@ hr {
 }
 
 .links {
-    margin: 20px;
     display: flex;
     justify-content: center;
     gap: 15px;
+    margin: 20px;
     flex-wrap: wrap;
 }
 
@@ -218,9 +213,10 @@ footer {
 
 /* CELULAR */
 @media (max-width: 700px) {
-    header {
+
+    header, .perfil {
         flex-direction: column;
-        gap: 15px;
+        text-align: center;
     }
 
     nav {
@@ -236,7 +232,13 @@ footer {
         width: 100%;
     }
 
-    .painel {
-        padding: 35px 6%;
+    .perfil-foto img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .perfil-mao img {
+        width: 130px;
+        height: 130px;
     }
 }
